@@ -1,0 +1,4 @@
+LIBRARY "FileDll"
+EXPORTS
+ProcessFile @1
+ProcessFileInMemory @2
